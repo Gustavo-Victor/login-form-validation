@@ -1,8 +1,18 @@
 {
   "name": "login-form-validation",
-  "private": true,
-  "version": "0.0.0",
+  "description": "A React application that implements front-end login form validation using React, React Hook Form, Yup, and TypeScript",
+  "private": false,
+  "version": "0.0.1",
   "type": "module",
+  "keywords": [
+    "ts",
+    "vite",
+    "react",
+    "react-hook-form",
+    "yup",
+    "login",
+    "form validation"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
@@ -30,5 +40,11 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.56.1",
     "vite": "^8.0.0"
-  }
+  }, 
+  "license": "MIT",
+  "author": {
+    "name": "Gustavo Victor",
+    "email": "gustavovbs270@gmail.com",
+    "url": "https://gustavo-victor-portfolio.vercel.app/"
+  } 
 }
